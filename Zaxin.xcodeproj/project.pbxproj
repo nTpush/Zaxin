@@ -15,7 +15,6 @@
 		A10000000000000000000045 /* PriceCalibrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000035 /* PriceCalibrationView.swift */; };
 		A10000000000000000000049 /* SentenceField.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003A /* SentenceField.swift */; };
 		A1000000000000000000004D /* OtherLifeSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003D /* OtherLifeSheet.swift */; };
-		A10000000000000000000050 /* InfoPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003E /* InfoPages.swift */; };
 		A10000000000000000000051 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003F /* PrivacyInfo.xcprivacy */; };
 		A10000000000000000000047 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000037 /* Assets.xcassets */; };
 		A10000000000000000000048 /* zaxin_data.json in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000038 /* zaxin_data.json */; };
@@ -30,7 +29,6 @@
 		A10000000000000000000035 /* PriceCalibrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceCalibrationView.swift; sourceTree = "<group>"; };
 		A1000000000000000000003A /* SentenceField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SentenceField.swift; sourceTree = "<group>"; };
 		A1000000000000000000003D /* OtherLifeSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtherLifeSheet.swift; sourceTree = "<group>"; };
-		A1000000000000000000003E /* InfoPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoPages.swift; sourceTree = "<group>"; };
 		A1000000000000000000003F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		A10000000000000000000037 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A10000000000000000000038 /* zaxin_data.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = zaxin_data.json; sourceTree = "<group>"; };
@@ -75,7 +73,6 @@
 				A10000000000000000000035 /* PriceCalibrationView.swift */,
 				A1000000000000000000003A /* SentenceField.swift */,
 				A1000000000000000000003D /* OtherLifeSheet.swift */,
-				A1000000000000000000003E /* InfoPages.swift */,
 				A1000000000000000000003F /* PrivacyInfo.xcprivacy */,
 				A10000000000000000000037 /* Assets.xcassets */,
 				A10000000000000000000038 /* zaxin_data.json */,
@@ -163,7 +160,6 @@
 				A10000000000000000000045 /* PriceCalibrationView.swift in Sources */,
 				A10000000000000000000049 /* SentenceField.swift in Sources */,
 				A1000000000000000000004D /* OtherLifeSheet.swift in Sources */,
-				A10000000000000000000050 /* InfoPages.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
