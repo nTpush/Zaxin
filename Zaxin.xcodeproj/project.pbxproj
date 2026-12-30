@@ -1,0 +1,288 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000040 /* ZaxinApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000030 /* ZaxinApp.swift */; };
+		A10000000000000000000041 /* ZaxinData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000031 /* ZaxinData.swift */; };
+		A10000000000000000000042 /* ZaxinStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000032 /* ZaxinStore.swift */; };
+		A10000000000000000000043 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000033 /* HomeView.swift */; };
+		A10000000000000000000044 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000034 /* SettingsView.swift */; };
+		A10000000000000000000045 /* PriceCalibrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000035 /* PriceCalibrationView.swift */; };
+		A10000000000000000000049 /* SentenceField.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003A /* SentenceField.swift */; };
+		A1000000000000000000004D /* OtherLifeSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003D /* OtherLifeSheet.swift */; };
+		A10000000000000000000050 /* InfoPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003E /* InfoPages.swift */; };
+		A10000000000000000000051 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003F /* PrivacyInfo.xcprivacy */; };
+		A10000000000000000000047 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000037 /* Assets.xcassets */; };
+		A10000000000000000000048 /* zaxin_data.json in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000038 /* zaxin_data.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000030 /* ZaxinApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZaxinApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000031 /* ZaxinData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZaxinData.swift; sourceTree = "<group>"; };
+		A10000000000000000000032 /* ZaxinStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZaxinStore.swift; sourceTree = "<group>"; };
+		A10000000000000000000033 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A10000000000000000000034 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A10000000000000000000035 /* PriceCalibrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceCalibrationView.swift; sourceTree = "<group>"; };
+		A1000000000000000000003A /* SentenceField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SentenceField.swift; sourceTree = "<group>"; };
+		A1000000000000000000003D /* OtherLifeSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtherLifeSheet.swift; sourceTree = "<group>"; };
+		A1000000000000000000003E /* InfoPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoPages.swift; sourceTree = "<group>"; };
+		A1000000000000000000003F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A10000000000000000000037 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000038 /* zaxin_data.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = zaxin_data.json; sourceTree = "<group>"; };
+		A10000000000000000000039 /* Zaxin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Zaxin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000012 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000004 /* Zaxin */,
+				A10000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000039 /* Zaxin.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000004 /* Zaxin */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000030 /* ZaxinApp.swift */,
+				A10000000000000000000031 /* ZaxinData.swift */,
+				A10000000000000000000032 /* ZaxinStore.swift */,
+				A10000000000000000000033 /* HomeView.swift */,
+				A10000000000000000000034 /* SettingsView.swift */,
+				A10000000000000000000035 /* PriceCalibrationView.swift */,
+				A1000000000000000000003A /* SentenceField.swift */,
+				A1000000000000000000003D /* OtherLifeSheet.swift */,
+				A1000000000000000000003E /* InfoPages.swift */,
+				A1000000000000000000003F /* PrivacyInfo.xcprivacy */,
+				A10000000000000000000037 /* Assets.xcassets */,
+				A10000000000000000000038 /* zaxin_data.json */,
+			);
+			path = Zaxin;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000010 /* Zaxin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000021 /* Build configuration list for PBXNativeTarget "Zaxin" */;
+			buildPhases = (
+				A10000000000000000000011 /* Sources */,
+				A10000000000000000000012 /* Frameworks */,
+				A10000000000000000000013 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Zaxin;
+			productName = Zaxin;
+			productReference = A10000000000000000000039 /* Zaxin.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2730;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					A10000000000000000000010 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000020 /* Build configuration list for PBXProject "Zaxin" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = A10000000000000000000002;
+			productRefGroup = A10000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000010 /* Zaxin */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000013 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000047 /* Assets.xcassets in Resources */,
+				A10000000000000000000051 /* PrivacyInfo.xcprivacy in Resources */,
+				A10000000000000000000048 /* zaxin_data.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000011 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000040 /* ZaxinApp.swift in Sources */,
+				A10000000000000000000041 /* ZaxinData.swift in Sources */,
+				A10000000000000000000042 /* ZaxinStore.swift in Sources */,
+				A10000000000000000000043 /* HomeView.swift in Sources */,
+				A10000000000000000000044 /* SettingsView.swift in Sources */,
+				A10000000000000000000045 /* PriceCalibrationView.swift in Sources */,
+				A10000000000000000000049 /* SentenceField.swift in Sources */,
+				A1000000000000000000004D /* OtherLifeSheet.swift in Sources */,
+				A10000000000000000000050 /* InfoPages.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_SWIFT_FLAGS = "-disable-sandbox";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A10000000000000000000023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_SWIFT_FLAGS = "-disable-sandbox";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000000000000000000024 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "扎心";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zaxin.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A10000000000000000000025 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "扎心";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zaxin.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000020 /* Build configuration list for PBXProject "Zaxin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000022 /* Debug */,
+				A10000000000000000000023 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000021 /* Build configuration list for PBXNativeTarget "Zaxin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000024 /* Debug */,
+				A10000000000000000000025 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000001 /* Project object */;
+}
