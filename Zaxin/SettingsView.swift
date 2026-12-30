@@ -481,6 +481,10 @@ struct SupportView: View {
 }
 
 struct AboutZaxinView: View {
+    private var appVersion: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0"
+    }
+
     var body: some View {
         InfoPage(
             title: "关于扎心",
@@ -490,7 +494,7 @@ struct AboutZaxinView: View {
                 InfoSection(title: "一把有限的尺", body: "它只量有价签的部分。价格与来源可以查看，个人尺度可以修改，剩余的判断留给你。"),
                 InfoSection(title: "离线而克制", body: "没有账号、推送、排行榜和实时行情。你输入的内容不留历史，修改只存本机。")
             ],
-            footer: "版本 \(ZaxinData.DataVersion)\n数据地区：\(ZaxinData.UnifiedRegion)\n价格基准日：\(ZaxinData.UnifiedDate)"
+            footer: "App 版本 \(appVersion) · 数据版本 \(ZaxinData.DataVersion)\n数据地区：\(ZaxinData.UnifiedRegion)\n价格基准日：\(ZaxinData.UnifiedDate)"
         )
     }
 }
